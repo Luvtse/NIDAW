@@ -139,6 +139,894 @@
         "services/api/internal/modules/notifications/interfaces/event_consumer.go",
         "services/api/internal/modules/telephony/interfaces/event_consumer.go"
       ]
+    },
+    {
+      "type": "vorax.order.created",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.orders",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "order_id",
+        "restaurant_id",
+        "status"
+      ],
+      "conditional_fields": [
+        "driver_id",
+        "reason_code",
+        "pricing_snapshot_version"
+      ],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "One event per Phase 5 lifecycle state; each must correspond to a persisted orders transition with actor and timestamp."
+    },
+    {
+      "type": "vorax.order.notified",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.orders",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "order_id",
+        "restaurant_id",
+        "status"
+      ],
+      "conditional_fields": [
+        "driver_id",
+        "reason_code",
+        "pricing_snapshot_version"
+      ],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "One event per Phase 5 lifecycle state; each must correspond to a persisted orders transition with actor and timestamp."
+    },
+    {
+      "type": "vorax.order.accepted",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.orders",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "order_id",
+        "restaurant_id",
+        "status"
+      ],
+      "conditional_fields": [
+        "driver_id",
+        "reason_code",
+        "pricing_snapshot_version"
+      ],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "One event per Phase 5 lifecycle state; each must correspond to a persisted orders transition with actor and timestamp."
+    },
+    {
+      "type": "vorax.order.rejected",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.orders",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "order_id",
+        "restaurant_id",
+        "status"
+      ],
+      "conditional_fields": [
+        "driver_id",
+        "reason_code",
+        "pricing_snapshot_version"
+      ],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "One event per Phase 5 lifecycle state; each must correspond to a persisted orders transition with actor and timestamp."
+    },
+    {
+      "type": "vorax.order.preparing",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.orders",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "order_id",
+        "restaurant_id",
+        "status"
+      ],
+      "conditional_fields": [
+        "driver_id",
+        "reason_code",
+        "pricing_snapshot_version"
+      ],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "One event per Phase 5 lifecycle state; each must correspond to a persisted orders transition with actor and timestamp."
+    },
+    {
+      "type": "vorax.order.ready",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.orders",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "order_id",
+        "restaurant_id",
+        "status"
+      ],
+      "conditional_fields": [
+        "driver_id",
+        "reason_code",
+        "pricing_snapshot_version"
+      ],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "One event per Phase 5 lifecycle state; each must correspond to a persisted orders transition with actor and timestamp."
+    },
+    {
+      "type": "vorax.order.handoff_complete",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.orders",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "order_id",
+        "restaurant_id",
+        "status"
+      ],
+      "conditional_fields": [
+        "driver_id",
+        "reason_code",
+        "pricing_snapshot_version"
+      ],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "One event per Phase 5 lifecycle state; each must correspond to a persisted orders transition with actor and timestamp."
+    },
+    {
+      "type": "vorax.order.courier_requested",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.orders",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "order_id",
+        "restaurant_id",
+        "status"
+      ],
+      "conditional_fields": [
+        "driver_id",
+        "reason_code",
+        "pricing_snapshot_version"
+      ],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "One event per Phase 5 lifecycle state; each must correspond to a persisted orders transition with actor and timestamp."
+    },
+    {
+      "type": "vorax.order.assigned",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.orders",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "order_id",
+        "restaurant_id",
+        "status"
+      ],
+      "conditional_fields": [
+        "driver_id",
+        "reason_code",
+        "pricing_snapshot_version"
+      ],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "One event per Phase 5 lifecycle state; each must correspond to a persisted orders transition with actor and timestamp."
+    },
+    {
+      "type": "vorax.order.arriving",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.orders",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "order_id",
+        "restaurant_id",
+        "status"
+      ],
+      "conditional_fields": [
+        "driver_id",
+        "reason_code",
+        "pricing_snapshot_version"
+      ],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "One event per Phase 5 lifecycle state; each must correspond to a persisted orders transition with actor and timestamp."
+    },
+    {
+      "type": "vorax.order.picked_up",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.orders",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "order_id",
+        "restaurant_id",
+        "status"
+      ],
+      "conditional_fields": [
+        "driver_id",
+        "reason_code",
+        "pricing_snapshot_version"
+      ],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "One event per Phase 5 lifecycle state; each must correspond to a persisted orders transition with actor and timestamp."
+    },
+    {
+      "type": "vorax.order.in_progress",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.orders",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "order_id",
+        "restaurant_id",
+        "status"
+      ],
+      "conditional_fields": [
+        "driver_id",
+        "reason_code",
+        "pricing_snapshot_version"
+      ],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "One event per Phase 5 lifecycle state; each must correspond to a persisted orders transition with actor and timestamp."
+    },
+    {
+      "type": "vorax.order.delivered",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.orders",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "order_id",
+        "restaurant_id",
+        "status"
+      ],
+      "conditional_fields": [
+        "driver_id",
+        "reason_code",
+        "pricing_snapshot_version"
+      ],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "One event per Phase 5 lifecycle state; each must correspond to a persisted orders transition with actor and timestamp."
+    },
+    {
+      "type": "vorax.order.completed",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.orders",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "order_id",
+        "restaurant_id",
+        "status"
+      ],
+      "conditional_fields": [
+        "driver_id",
+        "reason_code",
+        "pricing_snapshot_version"
+      ],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "One event per Phase 5 lifecycle state; each must correspond to a persisted orders transition with actor and timestamp."
+    },
+    {
+      "type": "vorax.order.cancelled_customer",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.orders",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "order_id",
+        "restaurant_id",
+        "status"
+      ],
+      "conditional_fields": [
+        "driver_id",
+        "reason_code",
+        "pricing_snapshot_version"
+      ],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "One event per Phase 5 lifecycle state; each must correspond to a persisted orders transition with actor and timestamp."
+    },
+    {
+      "type": "vorax.order.cancelled_restaurant",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.orders",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "order_id",
+        "restaurant_id",
+        "status"
+      ],
+      "conditional_fields": [
+        "driver_id",
+        "reason_code",
+        "pricing_snapshot_version"
+      ],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "One event per Phase 5 lifecycle state; each must correspond to a persisted orders transition with actor and timestamp."
+    },
+    {
+      "type": "vorax.order.cancelled_platform",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.orders",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "order_id",
+        "restaurant_id",
+        "status"
+      ],
+      "conditional_fields": [
+        "driver_id",
+        "reason_code",
+        "pricing_snapshot_version"
+      ],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "One event per Phase 5 lifecycle state; each must correspond to a persisted orders transition with actor and timestamp."
+    },
+    {
+      "type": "vorax.order.no_courier",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.orders",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "order_id",
+        "restaurant_id",
+        "status"
+      ],
+      "conditional_fields": [
+        "driver_id",
+        "reason_code",
+        "pricing_snapshot_version"
+      ],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "One event per Phase 5 lifecycle state; each must correspond to a persisted orders transition with actor and timestamp."
+    },
+    {
+      "type": "vorax.order.failed_delivery",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.orders",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "order_id",
+        "restaurant_id",
+        "status"
+      ],
+      "conditional_fields": [
+        "driver_id",
+        "reason_code",
+        "pricing_snapshot_version"
+      ],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "One event per Phase 5 lifecycle state; each must correspond to a persisted orders transition with actor and timestamp."
+    },
+    {
+      "type": "vorax.order.refund_pending",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.orders",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "order_id",
+        "restaurant_id",
+        "status"
+      ],
+      "conditional_fields": [
+        "driver_id",
+        "reason_code",
+        "pricing_snapshot_version"
+      ],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "One event per Phase 5 lifecycle state; each must correspond to a persisted orders transition with actor and timestamp."
+    },
+    {
+      "type": "vorax.order.refunded",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.orders",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "order_id",
+        "restaurant_id",
+        "status"
+      ],
+      "conditional_fields": [
+        "driver_id",
+        "reason_code",
+        "pricing_snapshot_version"
+      ],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "One event per Phase 5 lifecycle state; each must correspond to a persisted orders transition with actor and timestamp."
+    },
+    {
+      "type": "vorax.order.disputed",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.orders",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "order_id",
+        "restaurant_id",
+        "status"
+      ],
+      "conditional_fields": [
+        "driver_id",
+        "reason_code",
+        "pricing_snapshot_version"
+      ],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "One event per Phase 5 lifecycle state; each must correspond to a persisted orders transition with actor and timestamp."
+    },
+    {
+      "type": "vorax.delivery.requested",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.deliveries",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "delivery_id",
+        "order_id",
+        "courier_vehicle_class"
+      ],
+      "conditional_fields": [
+        "driver_id",
+        "offer_id",
+        "eligibility_decision_reason"
+      ],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "Delivery-side transitions per Phase 7; courier_vehicle_class is the immutable snapshot taken at assignment."
+    },
+    {
+      "type": "vorax.delivery.offer_sent",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.deliveries",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "delivery_id",
+        "order_id",
+        "courier_vehicle_class"
+      ],
+      "conditional_fields": [
+        "driver_id",
+        "offer_id",
+        "eligibility_decision_reason"
+      ],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "Delivery-side transitions per Phase 7; courier_vehicle_class is the immutable snapshot taken at assignment."
+    },
+    {
+      "type": "vorax.delivery.offer_accepted",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.deliveries",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "delivery_id",
+        "order_id",
+        "courier_vehicle_class"
+      ],
+      "conditional_fields": [
+        "driver_id",
+        "offer_id",
+        "eligibility_decision_reason"
+      ],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "Delivery-side transitions per Phase 7; courier_vehicle_class is the immutable snapshot taken at assignment."
+    },
+    {
+      "type": "vorax.delivery.offer_expired",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.deliveries",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "delivery_id",
+        "order_id",
+        "courier_vehicle_class"
+      ],
+      "conditional_fields": [
+        "driver_id",
+        "offer_id",
+        "eligibility_decision_reason"
+      ],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "Delivery-side transitions per Phase 7; courier_vehicle_class is the immutable snapshot taken at assignment."
+    },
+    {
+      "type": "vorax.delivery.reassigned",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.deliveries",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "delivery_id",
+        "order_id",
+        "courier_vehicle_class"
+      ],
+      "conditional_fields": [
+        "driver_id",
+        "offer_id",
+        "eligibility_decision_reason"
+      ],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "Delivery-side transitions per Phase 7; courier_vehicle_class is the immutable snapshot taken at assignment."
+    },
+    {
+      "type": "vorax.delivery.picked_up",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.deliveries",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "delivery_id",
+        "order_id",
+        "courier_vehicle_class"
+      ],
+      "conditional_fields": [
+        "driver_id",
+        "offer_id",
+        "eligibility_decision_reason"
+      ],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "Delivery-side transitions per Phase 7; courier_vehicle_class is the immutable snapshot taken at assignment."
+    },
+    {
+      "type": "vorax.delivery.in_progress",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.deliveries",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "delivery_id",
+        "order_id",
+        "courier_vehicle_class"
+      ],
+      "conditional_fields": [
+        "driver_id",
+        "offer_id",
+        "eligibility_decision_reason"
+      ],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "Delivery-side transitions per Phase 7; courier_vehicle_class is the immutable snapshot taken at assignment."
+    },
+    {
+      "type": "vorax.delivery.delivered",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.deliveries",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "delivery_id",
+        "order_id",
+        "courier_vehicle_class"
+      ],
+      "conditional_fields": [
+        "driver_id",
+        "offer_id",
+        "eligibility_decision_reason"
+      ],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "Delivery-side transitions per Phase 7; courier_vehicle_class is the immutable snapshot taken at assignment."
+    },
+    {
+      "type": "vorax.delivery.exception_reported",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.deliveries",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "delivery_id",
+        "order_id",
+        "courier_vehicle_class"
+      ],
+      "conditional_fields": [
+        "driver_id",
+        "offer_id",
+        "eligibility_decision_reason"
+      ],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "Delivery-side transitions per Phase 7; courier_vehicle_class is the immutable snapshot taken at assignment."
+    },
+    {
+      "type": "vorax.commission.created",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.commission",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "obligation_id",
+        "driver_id",
+        "amount_minor_units",
+        "currency",
+        "idempotency_key"
+      ],
+      "conditional_fields": [],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "Emitted once per qualifying completed delivery when commission_obligations row commits; keyed by idempotency_key (Phase 9)."
+    },
+    {
+      "type": "vorax.payment.status_changed",
+      "schema_version": 1,
+      "producer": "Vorax (planned; no persisted producer exists yet)",
+      "topic": "vorax.payments",
+      "required_fields": [
+        "event_id",
+        "occurred_at",
+        "correlation_id",
+        "order_id",
+        "provider",
+        "provider_transaction_id",
+        "status"
+      ],
+      "conditional_fields": [
+        "previous_status"
+      ],
+      "consumers": [],
+      "consumer_status": "Planned contract only. No event may be published until the backing transition is persisted (Phase 5/7/9/16). Consumers must be idempotent on event_id.",
+      "source_paths": [
+        "services/api/internal/modules/vorax/application/ports.go",
+        "docs/vorax-gap-report.md"
+      ],
+      "status": "planned",
+      "notes": "Status \u2208 pending|succeeded|failed|reversed; success requires provider verification, not callback receipt alone (Phase 8). Idempotent on provider+provider_transaction_id."
     }
   ]
 }
